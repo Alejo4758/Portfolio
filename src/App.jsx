@@ -1,5 +1,7 @@
+import SpaceBackground from "./components/SpaceBackground/SpaceBackground";
+
 export default function App () {
   return (
-    <h1>Hola Mundo</h1>
+    <SpaceBackground/>
   )
 }
