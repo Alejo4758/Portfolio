@@ -11,7 +11,7 @@ export default function HeroSection () {
                         <div className="relative w-56 h-56 sm:w-64 sm:h-64 rounded-full p-2 border border-ember/40 bg-night/80 backdrop-blur-sm">
                             <div className="w-full h-full rounded-full p-1.5 border border-dashed border-starlight/30">
                                 <img className="w-full h-full object-cover rounded-full grayscale-15 group-hover:grayscale-0 transition-all duration-500"
-                                     src="/src/public/foto.jpg" alt="Alejo Lopez"
+                                     src="/src/public/photo_profile.webp" alt="Alejo Lopez"
                                 />
                             </div>
                         </div>
