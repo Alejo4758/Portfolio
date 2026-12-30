@@ -1,12 +1,21 @@
 @import "tailwindcss";
 
 @theme {
-    --color-background: #0a0f1c;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "DM Sans", sans-serif;
+  --font-mono: "Space Mono", monospace;
+  
+  --color-night: #0a0f1c;
+  --color-campfire: #ff7e29;
+  --color-ember: #f59e0b;
+  --color-timber: #1e3a2f;
+  --color-starlight: #f4ecd8;  
+  --color-background: #0a0f1c;
 
-    --background-image-campfire-glow: radial-gradient(
-        ellipse at bottom,
-        rgba(255, 126, 41, 0.12) 0%,
-        rgba(30, 58, 47, 0.15) 40%,
-        transparent 75%
-    );
+  --background-image-campfire-glow: radial-gradient(
+    ellipse at bottom,
+    rgba(255, 126, 41, 0.12) 0%,
+    rgba(30, 58, 47, 0.15) 40%,
+    transparent 75%
+  );
 }

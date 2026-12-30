@@ -97,7 +97,7 @@ export default function SpaceBackground () {
     }, []);
 
     return (
-        <div className="fixed inset-0 pointer-events-none overflow-hidden bg-background" aria-hidden="true">
+        <div className="fixed inset-0 pointer-events-none overflow-hidden bg-night" aria-hidden="true">
             <div className="absolute inset-x-0 bottom-0 h-[45vh] bg-campfire-glow"/>
             <canvas ref={canvasRef} className="block w-full h-full"/>
         </div>
